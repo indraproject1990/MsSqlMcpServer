@@ -1,0 +1,6 @@
+@MsSqlMcpServer_HostAddress = http://localhost:5009
+
+GET {{MsSqlMcpServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
