@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MsSqlMcpServer.Tests/MsSqlMcpServer.Tests.csproj" />
+  <Project Path="MsSqlMcpServer/MsSqlMcpServer.csproj" />
+</Solution>
